@@ -22,11 +22,11 @@ Testing Type: Manual Testing
 | Metric           | Count |
 | ---------------- | ----: |
 | Total Test Cases |    30 |
-| Executed         |     0 |
-| Passed           |     0 |
-| Failed           |     0 |
+| Executed         |    10 |
+| Passed           |     8 |
+| Failed           |     2 |
 | Blocked          |     0 |
-| Not Run          |    30 |
+| Not Run          |    20 |
 
 ## 4. Module-wise Test Cases
 
